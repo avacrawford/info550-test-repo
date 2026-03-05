@@ -8,7 +8,7 @@ output: github_document
 
 Here is text that my first commit in my first repo.
 
-
+i am now adding a new line to first commit section.
 # My second commit
 
 Here is text for my second commit.

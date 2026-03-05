@@ -1,5 +1,5 @@
 ---
-title: My first git repo
+title: My first git repo (my first git repo on main branch)
 author: Ava Crawford
 output: github_document
 ---

@@ -12,3 +12,5 @@ Here is some text that constitutes my first commit in my first repo.
 # My second commit
 
 Here is text for my second commit.
+#My third commit
+Third text.

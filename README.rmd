@@ -17,3 +17,6 @@ Third text.
 
 #My test branch
 This is some text for my test branch.
+
+#New test branch
+Here is some new text to commit.

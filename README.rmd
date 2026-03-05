@@ -6,7 +6,7 @@ output: github_document
 
 # My first commit
 
-Here is some text that constitutes my first commit in my first repo.
+Here is text that my first commit in my first repo.
 
 
 # My second commit
@@ -14,3 +14,6 @@ Here is some text that constitutes my first commit in my first repo.
 Here is text for my second commit.
 #My third commit
 Third text.
+
+#My test branch
+This is some text for my test branch.

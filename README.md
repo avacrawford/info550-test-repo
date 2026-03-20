@@ -10,7 +10,8 @@ Here is text that my first commit in my first repo.
 
 i am now adding a new line to first commit section. \# My second commit
 
-Here is text for my second commit. \#My third commit Third text.
+Here is text for my second commit. Text for another commit. \#My third
+commit Third text. hello.
 
 \#My test branch This is some text for my test branch.
 
